@@ -1,9 +1,10 @@
 # Brain Vault
 
-31 things worth keeping. Browse them on the site, or here.
+32 things worth keeping. Browse them on the site, or here.
 
 | Saved | Title | Shelf | Topic | Note |
 |-------|-------|-------|-------|------|
+| 26 Oct 2026 | [reception](https://reception.sh/) | Inspiration | Startups and product | website inspiration |
 | 23 Oct 2026 | [Brownfield Agentic Engineering](https://addyosmani.com/blog/brownfield-agentic-engineering/) | Reading | AI and agents |  |
 | 18 Oct 2026 | [AI Screenshots & App Mockups for Mac](https://moonjar.ai/) | Inspiration | AI and agents | inspiration for website design |
 | 18 Oct 2026 | [Deslopify \| Ugly App In. Beautiful App Out.](https://deslopify.studio/) | Inspiration | Design | website inspiration |

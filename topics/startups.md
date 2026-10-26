@@ -1,5 +1,14 @@
 # Startups and product
 
+### [reception](https://reception.sh/)
+> Be there when your users need you. Native in-app chat, with every conversation in one simple inbox.
+
+Inspiration · reception.sh · 26 Oct 2026
+
+**Note:** website inspiration
+
+---
+
 ### [Startup & Product Launch Videos from X](https://whatships.com/)
 > What Ships is a curated directory of 2,000+ startup launch videos from X. Browse product launch videos, demos, and walkthroughs linked to the original post.
 

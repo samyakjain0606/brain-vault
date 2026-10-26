@@ -1,7 +1,70 @@
 {
   "version": 1,
-  "updatedAt": "2026-10-23T16:15:45",
+  "updatedAt": "2026-10-26T18:11:22",
   "items": [
+    {
+      "id": "62e895f922",
+      "url": "https://reception.sh/",
+      "type": "article",
+      "title": "reception",
+      "description": "Be there when your users need you. Native in-app chat, with every conversation in one simple inbox.",
+      "note": "website inspiration",
+      "source": "reception.sh",
+      "host": "reception.sh",
+      "image": "https://reception.sh/opengraph-image.png?opengraph-image.0k-rc2g72ms6u.png",
+      "screenshot": "",
+      "savedAt": "2026-10-26",
+      "shelf": "inspiration",
+      "topic": "startups",
+      "tags": [],
+      "classifiedBy": "jev",
+      "needsReview": false,
+      "jev": {
+        "model": "jev-1.14.0",
+        "shelf": {
+          "reading": 0.0,
+          "post": 0.0,
+          "inspiration": 0.99,
+          "tool": 0.01
+        },
+        "topic": {
+          "ai": 0.04,
+          "engineering": 0.22,
+          "design": 0.25,
+          "startups": 0.48,
+          "craft": 0.0,
+          "writing": 0.0,
+          "money": 0.0,
+          "other": 0.01
+        },
+        "tags": {
+          "onboarding": 0.07,
+          "empty states": 0.04,
+          "landing page": 0.08,
+          "mobile app": 0.23,
+          "typography": 0.03,
+          "icons": 0.03,
+          "illustration": 0.03,
+          "animation": 0.03,
+          "design system": 0.04,
+          "ui patterns": 0.08,
+          "prompting": 0.02,
+          "ai agents": 0.39,
+          "coding tools": 0.03,
+          "claude": 0.02,
+          "open source": 0.03,
+          "essay": 0.02,
+          "productivity": 0.11,
+          "learning": 0.04,
+          "founders": 0.04,
+          "ideas": 0.05,
+          "branding": 0.39,
+          "writing style": 0.02,
+          "careers": 0.03
+        }
+      },
+      "shelfSource": "jev"
+    },
     {
       "id": "fccabe30e4",
       "url": "https://addyosmani.com/blog/brownfield-agentic-engineering/",
