@@ -1,7 +1,75 @@
 {
   "version": 1,
-  "updatedAt": "2026-10-26T18:11:22",
+  "updatedAt": "2026-11-25T12:30:56",
   "items": [
+    {
+      "id": "8e3229e897",
+      "url": "https://www.julian.com/",
+      "type": "article",
+      "title": "Julian Shapiro",
+      "description": "Handbooks to master hard skills: writing, startups, angel investing, hifi audio, and building muscle.",
+      "note": "",
+      "source": "julian.com",
+      "host": "julian.com",
+      "image": "https://cdn.prod.website-files.com/54a5a40be53a05f34703dd18/6ae801e2dc607490fc1dafdb_og-share.png",
+      "screenshot": "",
+      "savedAt": "2026-11-25",
+      "shelf": "reading",
+      "topic": "startups",
+      "tags": [
+        "learning",
+        "founders",
+        "writing style",
+        "careers"
+      ],
+      "classifiedBy": "jev",
+      "needsReview": false,
+      "jev": {
+        "model": "jev-1.14.0",
+        "shelf": {
+          "reading": 0.83,
+          "post": 0.0,
+          "inspiration": 0.1,
+          "tool": 0.07
+        },
+        "topic": {
+          "ai": 0.0,
+          "engineering": 0.0,
+          "design": 0.0,
+          "startups": 0.51,
+          "craft": 0.42,
+          "writing": 0.04,
+          "money": 0.01,
+          "other": 0.02
+        },
+        "tags": {
+          "onboarding": 0.03,
+          "empty states": 0.03,
+          "landing page": 0.03,
+          "mobile app": 0.02,
+          "typography": 0.03,
+          "icons": 0.02,
+          "illustration": 0.03,
+          "animation": 0.11,
+          "design system": 0.02,
+          "ui patterns": 0.02,
+          "prompting": 0.05,
+          "ai agents": 0.03,
+          "coding tools": 0.05,
+          "claude": 0.01,
+          "open source": 0.02,
+          "essay": 0.14,
+          "productivity": 0.25,
+          "learning": 0.95,
+          "founders": 0.88,
+          "ideas": 0.12,
+          "branding": 0.22,
+          "writing style": 0.84,
+          "careers": 0.71
+        }
+      },
+      "shelfSource": "user"
+    },
     {
       "id": "62e895f922",
       "url": "https://reception.sh/",

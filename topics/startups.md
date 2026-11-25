@@ -1,5 +1,13 @@
 # Startups and product
 
+### [Julian Shapiro](https://www.julian.com/)
+> Handbooks to master hard skills: writing, startups, angel investing, hifi audio, and building muscle.
+
+Reading · julian.com · 25 Nov 2026
+Tags: learning, founders, writing style, careers
+
+---
+
 ### [reception](https://reception.sh/)
 > Be there when your users need you. Native in-app chat, with every conversation in one simple inbox.
 
