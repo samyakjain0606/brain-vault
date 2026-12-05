@@ -1,7 +1,74 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-25T12:30:56",
+  "updatedAt": "2026-12-05T22:00:41",
   "items": [
+    {
+      "id": "cc0ff17626",
+      "url": "https://crewtower.app/?ref=macpip",
+      "type": "article",
+      "title": "CrewTower: your AI coding agents, in your Mac’s notch",
+      "description": "Your AI agents, together in your Mac’s notch. Follow progress, answer requests, and return to the right session across desktop apps and terminals.",
+      "note": "",
+      "source": "crewtower.app",
+      "host": "crewtower.app",
+      "image": "https://crewtower.app/assets/og-v6.jpg",
+      "screenshot": "shots/2026-12-05-1f0efd2d.jpg",
+      "savedAt": "2026-12-05",
+      "shelf": "inspiration",
+      "topic": "ai",
+      "tags": [
+        "ai agents",
+        "coding tools",
+        "productivity"
+      ],
+      "classifiedBy": "jev",
+      "needsReview": false,
+      "jev": {
+        "model": "jev-1.14.0",
+        "shelf": {
+          "reading": 0.0,
+          "post": 0.0,
+          "inspiration": 0.16,
+          "tool": 0.84
+        },
+        "topic": {
+          "ai": 0.98,
+          "engineering": 0.02,
+          "design": 0.0,
+          "startups": 0.0,
+          "craft": 0.0,
+          "writing": 0.0,
+          "money": 0.0,
+          "other": 0.0
+        },
+        "tags": {
+          "onboarding": 0.16,
+          "empty states": 0.02,
+          "landing page": 0.03,
+          "mobile app": 0.02,
+          "typography": 0.02,
+          "icons": 0.05,
+          "illustration": 0.04,
+          "animation": 0.02,
+          "design system": 0.02,
+          "ui patterns": 0.04,
+          "prompting": 0.06,
+          "ai agents": 0.97,
+          "coding tools": 0.93,
+          "claude": 0.58,
+          "open source": 0.03,
+          "essay": 0.02,
+          "productivity": 0.9,
+          "learning": 0.06,
+          "founders": 0.02,
+          "ideas": 0.02,
+          "branding": 0.47,
+          "writing style": 0.02,
+          "careers": 0.03
+        }
+      },
+      "shelfSource": "user"
+    },
     {
       "id": "8e3229e897",
       "url": "https://www.julian.com/",

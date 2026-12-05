@@ -1,5 +1,13 @@
 # AI and agents
 
+### [CrewTower: your AI coding agents, in your Mac’s notch](https://crewtower.app/?ref=macpip)
+> Your AI agents, together in your Mac’s notch. Follow progress, answer requests, and return to the right session across desktop apps and terminals.
+
+Inspiration · crewtower.app · 5 Dec 2026
+Tags: ai agents, coding tools, productivity
+
+---
+
 ### [Brownfield Agentic Engineering](https://addyosmani.com/blog/brownfield-agentic-engineering/)
 > What it takes to run agents in a codebase older than the team
 

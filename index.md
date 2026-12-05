@@ -1,9 +1,10 @@
 # Brain Vault
 
-33 things worth keeping. Browse them on the site, or here.
+34 things worth keeping. Browse them on the site, or here.
 
 | Saved | Title | Shelf | Topic | Note |
 |-------|-------|-------|-------|------|
+| 5 Dec 2026 | [CrewTower: your AI coding agents, in your Mac’s notch](https://crewtower.app/?ref=macpip) | Inspiration | AI and agents |  |
 | 25 Nov 2026 | [Julian Shapiro](https://www.julian.com/) | Reading | Startups and product |  |
 | 26 Oct 2026 | [reception](https://reception.sh/) | Inspiration | Startups and product | website inspiration |
 | 23 Oct 2026 | [Brownfield Agentic Engineering](https://addyosmani.com/blog/brownfield-agentic-engineering/) | Reading | AI and agents |  |
