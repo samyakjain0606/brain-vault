@@ -1,7 +1,73 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T22:00:41",
+  "updatedAt": "2026-12-06T14:38:23",
   "items": [
+    {
+      "id": "b4c254a787",
+      "url": "https://github.com/ibelick/skills",
+      "type": "repo",
+      "title": "ibelick/skills",
+      "description": "Making things with agents. Contribute to ibelick/skills development by creating an account on GitHub.",
+      "note": "UI skills",
+      "source": "GitHub",
+      "host": "github.com",
+      "image": "https://repository-images.githubusercontent.com/1477558518/c730d0d0-da60-4e41-9c97-0695d896bcc9",
+      "screenshot": "",
+      "savedAt": "2026-12-06",
+      "shelf": "tool",
+      "topic": "design",
+      "tags": [
+        "open source",
+        "ai agents"
+      ],
+      "classifiedBy": "jev",
+      "needsReview": false,
+      "jev": {
+        "model": "jev-1.14.0",
+        "shelf": {
+          "reading": 0.0,
+          "post": 0.0,
+          "inspiration": 0.11,
+          "tool": 0.89
+        },
+        "topic": {
+          "ai": 0.43,
+          "engineering": 0.04,
+          "design": 0.53,
+          "startups": 0.0,
+          "craft": 0.0,
+          "writing": 0.0,
+          "money": 0.0,
+          "other": 0.0
+        },
+        "tags": {
+          "onboarding": 0.04,
+          "empty states": 0.03,
+          "landing page": 0.05,
+          "mobile app": 0.16,
+          "typography": 0.33,
+          "icons": 0.08,
+          "illustration": 0.21,
+          "animation": 0.27,
+          "design system": 0.35,
+          "ui patterns": 0.5,
+          "prompting": 0.09,
+          "ai agents": 0.85,
+          "coding tools": 0.4,
+          "claude": 0.14,
+          "open source": 0.97,
+          "essay": 0.02,
+          "productivity": 0.12,
+          "learning": 0.48,
+          "founders": 0.02,
+          "ideas": 0.13,
+          "branding": 0.11,
+          "writing style": 0.03,
+          "careers": 0.05
+        }
+      },
+      "shelfSource": "jev"
+    },
     {
       "id": "cc0ff17626",
       "url": "https://crewtower.app/?ref=macpip",

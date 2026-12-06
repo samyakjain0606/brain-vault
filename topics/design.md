@@ -1,5 +1,15 @@
 # Design
 
+### [ibelick/skills](https://github.com/ibelick/skills)
+> Making things with agents. Contribute to ibelick/skills development by creating an account on GitHub.
+
+Tools · GitHub · 6 Dec 2026
+Tags: open source, ai agents
+
+**Note:** UI skills
+
+---
+
 ### [Deslopify | Ugly App In. Beautiful App Out.](https://deslopify.studio/)
 > Send screenshots of your app. Get them back beautiful, in days not months.
 
