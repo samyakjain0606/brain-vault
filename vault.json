@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T14:38:23",
+  "updatedAt": "2026-12-09T11:27:46",
   "items": [
     {
       "id": "b4c254a787",
@@ -466,20 +466,22 @@
       "id": "0db632a8b0",
       "url": "https://x.com/hii_mohit/status/2108809851136815223?s=20",
       "type": "tweet",
-      "title": "introducing https://t.co/GGL3ww4Oc0 ",
+      "title": "Homy launch film",
       "description": "",
       "note": "Video inspiration",
       "source": "X",
       "host": "x.com",
-      "image": "",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2108809806920445952/img/xxQTUB7sXnNhaf0o.jpg",
       "screenshot": "",
       "savedAt": "2026-10-11",
       "author": "Mohit Vaswani",
       "handle": "hii_mohit",
       "text": "introducing https://t.co/GGL3ww4Oc0 \n\nyour mac deserves a better home for everything\n\n→ all your files in one place\n→ photos, videos, music & more\n→ a cute, friendly home for your digital life\n→ find and organize your stuff easily\n→ keep your mac clean and clutter-free… pic.twitter.com/xtMpCNdDDX",
-      "shelf": "post",
+      "shelf": "inspiration",
       "topic": "design",
-      "tags": [],
+      "tags": [
+        "video"
+      ],
       "classifiedBy": "jev",
       "needsReview": false,
       "jev": {
@@ -526,7 +528,12 @@
           "careers": 0.01
         }
       },
-      "shelfSource": "url"
+      "shelfSource": "user",
+      "video": {
+        "seconds": 40.1,
+        "width": 1920,
+        "height": 1080
+      }
     },
     {
       "id": "64033a3757",
@@ -660,20 +667,22 @@
       "id": "cfa3dafee4",
       "url": "https://x.com/PerezHatesAI/status/2107132379123077221?s=20",
       "type": "tweet",
-      "title": "I need to sit down 😭",
+      "title": "Meal planning app reel, 29.3M views",
       "description": "",
       "note": "Reaction video for Apps",
       "source": "X",
       "host": "x.com",
-      "image": "",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2107132324290916352/img/GSnlzuxtMGAm9lMa.jpg",
       "screenshot": "",
       "savedAt": "2026-10-06",
       "author": "Pedro Pérez",
       "handle": "PerezHatesAI",
       "text": "I need to sit down 😭\n\n29.3M views.\n376K saves.\n121K shares.\n\nFor a meal planning app.\n\nThe hook isn't the app.\nIt's this line:\n\n\"been shopping at Aldi literally for 7 years and I'm JUST NOWWW FINDING THIS????\"\n\nwhy it works:\n> she borrows a store everyone already shops at\n> \"7… pic.twitter.com/BCS1xVoMlt",
-      "shelf": "post",
+      "shelf": "inspiration",
       "topic": "writing",
-      "tags": [],
+      "tags": [
+        "video"
+      ],
       "classifiedBy": "jev",
       "needsReview": false,
       "jev": {
@@ -720,26 +729,33 @@
           "careers": 0.04
         }
       },
-      "shelfSource": "url"
+      "shelfSource": "user",
+      "video": {
+        "seconds": 42.3,
+        "width": 1080,
+        "height": 1920
+      }
     },
     {
       "id": "9116f3a07d",
       "url": "https://x.com/rajsinghfirst/status/2105982898675614085?s=20",
       "type": "tweet",
-      "title": "this launch video generated 2.4M+ views.",
+      "title": "Krea 2 launch film",
       "description": "",
       "note": "Launch video inspiration",
       "source": "X",
       "host": "x.com",
-      "image": "",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2105981334107906048/img/D55tIpZO_3mm-fP5.jpg",
       "screenshot": "",
       "savedAt": "2026-10-03",
       "author": "Raj Singh",
       "handle": "rajsinghfirst",
       "text": "this launch video generated 2.4M+ views.\n\nfull breakdown: https://t.co/w8CmHpYa2i pic.twitter.com/tYdwL9UyDU",
-      "shelf": "post",
+      "shelf": "inspiration",
       "topic": "startups",
-      "tags": [],
+      "tags": [
+        "video"
+      ],
       "classifiedBy": "jev",
       "needsReview": false,
       "jev": {
@@ -786,7 +802,12 @@
           "careers": 0.07
         }
       },
-      "shelfSource": "url"
+      "shelfSource": "user",
+      "video": {
+        "seconds": 67.2,
+        "width": 1080,
+        "height": 972
+      }
     },
     {
       "id": "3da332f1e6",

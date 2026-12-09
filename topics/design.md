@@ -20,9 +20,10 @@ Tags: mobile app
 
 ---
 
-### [introducing https://t.co/GGL3ww4Oc0 ](https://x.com/hii_mohit/status/2108809851136815223?s=20)
+### [Homy launch film](https://x.com/hii_mohit/status/2108809851136815223?s=20)
 
-Posts · X · 11 Oct 2026
+Inspiration · X · 11 Oct 2026
+Tags: video
 
 **Note:** Video inspiration
 

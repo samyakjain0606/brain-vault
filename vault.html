@@ -91,6 +91,7 @@
   .si:hover { background: var(--panel); }
   .si.on { background: var(--panel); color: var(--ink); font-weight: 500; }
   .sl { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .si.nest { padding: 6px 10px 6px 28px; font-size: 13px; }
   .sc { font-family: var(--mono); font-size: 12px; font-weight: 400; color: var(--label); }
   .dot { width: 8px; height: 8px; border-radius: 50%; flex: none; }
   .stags { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 8px; }
@@ -135,6 +136,9 @@
   .tile { width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 13px; background: #fff;
           box-shadow: 0 8px 20px rgba(42,42,39,.08), 0 0 0 1px rgba(42,42,39,.05); }
   .tile img { width: 28px; height: 28px; border-radius: 6px; }
+  .thumb.vid > img { object-position: center; }
+  .play { position: absolute; left: 8px; bottom: 8px; display: flex; align-items: center; gap: 5px; padding: 4px 9px 4px 7px; border-radius: 999px;
+          font-size: 11px; background: rgba(24,24,22,.74); color: #fff; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
   .badge { position: absolute; top: 8px; left: 8px; padding: 3px 8px; border-radius: 999px; font-size: 11px; background: rgba(255,255,255,.94);
            color: var(--ink); box-shadow: 0 1px 3px rgba(42,42,39,.12); }
   .cbody { display: flex; flex-direction: column; gap: 5px; padding: 0 2px; }
@@ -248,6 +252,7 @@
     .si { flex: none; padding: 7px 12px; border-radius: 999px; border: 1px solid var(--line-soft); background: #fff; }
     .si.on { background: var(--ink); border-color: var(--ink); color: #fff; }
     .si.on .sc { color: rgba(255,255,255,.7); }
+    .si.nest { padding: 7px 12px; font-size: 14px; }
     .stags { display: contents; }
     .tg, .more { flex: none; }
     .tools { flex-wrap: wrap; padding: 12px; }
@@ -346,6 +351,8 @@
     { key: "inspiration", name: "Inspiration" },
     { key: "tool", name: "Tools" },
   ];
+  // A tag inside a shelf that gets its own row under that shelf (#shelf=inspiration&tag=video).
+  const SUBSHELVES = [{ shelf: "inspiration", tag: "video", name: "Videos" }];
   const TOPICS = { ai: "AI and agents", engineering: "Software engineering", design: "Design", startups: "Startups and product",
                    craft: "Work and craft", writing: "Writing and content", money: "Money and markets", other: "Other" };
   const DOTS = { design: "#F2A27E", ai: "#A99CF0", craft: "#E2C36E", engineering: "#8FB3EA", startups: "#8CCBAE",
@@ -356,6 +363,7 @@
     xs: '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
     grid: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>',
     list: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4.5 6h.01M4.5 12h.01M4.5 18h.01" stroke-width="3"/></svg>',
+    play: '<svg width="9" height="9" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17L21 12z"/></svg>',
     arrow: '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>',
   };
 
@@ -381,6 +389,7 @@
   const topicOf = (i) => i.topic || "other";
   const imageOf = (i) => i.screenshot || i.image || "";
   const descOf = (i) => i.description || i.text || "";
+  const dur = (sec) => { const t = Math.round(sec || 0); return `${Math.floor(t / 60)}:${String(t % 60).padStart(2, "0")}`; };
   const squash = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
 
   // Tools and inspiration read better by their site name ("Lordicon", not "42,300+ animated icons - Lordicon").
@@ -466,13 +475,21 @@
   function renderSide() {
     const count = (f) => items.filter(f).length;
     const head = (label) => h("div", { class: "sh mono" }, label);
-    const item = (label, n, on, patch, dot) => h("button", { class: on ? "si on" : "si", type: "button", "aria-pressed": String(on), onclick: () => set(patch) },
+    const item = (label, n, on, patch, dot, cls) => h("button", { class: ["si", cls, on && "on"].filter(Boolean).join(" "), type: "button", "aria-pressed": String(on), onclick: () => set(patch) },
       dot ? h("span", { class: "dot", style: `background:${dot}` }) : null, h("span", { class: "sl" }, label), h("span", { class: "sc" }, n));
 
     const kids = [head("Shelves"), item("Everything", items.length, state.shelf === "all", { shelf: "all" })];
     SHELVES.forEach((s) => {
       const n = count((i) => i.shelf === s.key);
-      if (n) kids.push(item(s.name, n, state.shelf === s.key, { shelf: s.key }));
+      if (!n) return;
+      const subs = SUBSHELVES.filter((x) => x.shelf === s.key)
+        .map((x) => ({ ...x, n: count((i) => i.shelf === s.key && (i.tags || []).includes(x.tag)) })).filter((x) => x.n);
+      const inSub = state.shelf === s.key && subs.some((x) => state.tag === x.tag);
+      kids.push(item(s.name, n, state.shelf === s.key && !inSub, inSub ? { shelf: s.key, tag: null } : { shelf: s.key }));
+      subs.forEach((x) => {
+        const on = state.shelf === s.key && state.tag === x.tag;
+        kids.push(item(x.name, x.n, on, on ? { tag: null } : { shelf: s.key, tag: x.tag }, null, "nest"));
+      });
     });
 
     const topics = {};
@@ -532,6 +549,10 @@
       img.addEventListener("error", () => img.replaceWith(placeholder()));
       t.append(img);
     } else t.append(placeholder());
+    if (i.video) {
+      t.classList.add("vid");
+      t.append(h("span", { class: "play mono" }, icon("play"), i.video.seconds ? dur(i.video.seconds) : "Video"));
+    }
     return t;
   }
 
@@ -612,7 +633,7 @@
         fact("Saved", day(i.savedAt, true)),
         fact("Source", [i.author, i.source || host(i.url)].filter(Boolean).join(" on "))),
       (i.tags || []).length ? h("div", { class: "pvtags" }, i.tags.map((t) => h("button", { class: "tg", type: "button", onclick: () => set({ tag: t }) }, t))) : null,
-      h("a", { class: "open", href: i.url, target: "_blank", rel: "noopener" }, `Open on ${host(i.url)}`, icon("arrow")),
+      h("a", { class: "open", href: i.url, target: "_blank", rel: "noopener" }, `${i.video ? "Watch" : "Open"} on ${host(i.url)}`, icon("arrow")),
       related.length ? h("div", { class: "rel" }, h("span", { class: "wl" }, sameSite.length ? `More from ${host(i.url)}` : `Also tagged ${firstTag}`),
         related.map((r) => h("button", { class: "ri", type: "button", onclick: () => set({ sel: r.id }) }, h("img", { src: fav(r.url), alt: "" }), h("span", { class: "c1" }, nameOf(r))))) : null);
     pv.scrollTop = 0;

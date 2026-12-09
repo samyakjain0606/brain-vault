@@ -24,9 +24,10 @@ Tools · whatships.com · 6 Oct 2026
 
 ---
 
-### [this launch video generated 2.4M+ views.](https://x.com/rajsinghfirst/status/2105982898675614085?s=20)
+### [Krea 2 launch film](https://x.com/rajsinghfirst/status/2105982898675614085?s=20)
 
-Posts · X · 3 Oct 2026
+Inspiration · X · 3 Oct 2026
+Tags: video
 
 **Note:** Launch video inspiration
 

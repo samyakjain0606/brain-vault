@@ -11,11 +11,11 @@
 | 23 Oct 2026 | [Brownfield Agentic Engineering](https://addyosmani.com/blog/brownfield-agentic-engineering/) | Reading | AI and agents |  |
 | 18 Oct 2026 | [AI Screenshots & App Mockups for Mac](https://moonjar.ai/) | Inspiration | AI and agents | inspiration for website design |
 | 18 Oct 2026 | [Deslopify \| Ugly App In. Beautiful App Out.](https://deslopify.studio/) | Inspiration | Design | website inspiration |
-| 11 Oct 2026 | [introducing https://t.co/GGL3ww4Oc0 ](https://x.com/hii_mohit/status/2108809851136815223?s=20) | Posts | Design | Video inspiration |
+| 11 Oct 2026 | [Homy launch film](https://x.com/hii_mohit/status/2108809851136815223?s=20) | Inspiration | Design | Video inspiration |
 | 6 Oct 2026 | [Recommended reading/viewing](https://mariozechner.at/recommended-reading/) | Reading | Work and craft |  |
 | 6 Oct 2026 | [Startup & Product Launch Videos from X](https://whatships.com/) | Tools | Startups and product |  |
-| 6 Oct 2026 | [I need to sit down 😭](https://x.com/PerezHatesAI/status/2107132379123077221?s=20) | Posts | Writing and content | Reaction video for Apps |
-| 3 Oct 2026 | [this launch video generated 2.4M+ views.](https://x.com/rajsinghfirst/status/2105982898675614085?s=20) | Posts | Startups and product | Launch video inspiration |
+| 6 Oct 2026 | [Meal planning app reel, 29.3M views](https://x.com/PerezHatesAI/status/2107132379123077221?s=20) | Inspiration | Writing and content | Reaction video for Apps |
+| 3 Oct 2026 | [Krea 2 launch film](https://x.com/rajsinghfirst/status/2105982898675614085?s=20) | Inspiration | Startups and product | Launch video inspiration |
 | 1 Oct 2026 | [MetalForge — Shaders for SwiftUI, React Native & Web](https://metalforge.xyz/) | Tools | Design |  |
 | 25 Sep 2026 | [Inspo - Real websites worth studying.](https://inspomcp.dev/) | Inspiration | AI and agents |  |
 | 24 Sep 2026 | [Everything I know about good system design](https://www.seangoedecke.com/good-system-design/) | Reading | Software engineering |  |
